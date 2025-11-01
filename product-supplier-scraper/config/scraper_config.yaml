@@ -1,0 +1,41 @@
+scrapers:
+  indiamart_selenium:
+    enabled: true
+    base_url: https://www.indiamart.com
+    search_endpoint: https://www.indiamart.com/search.mp?ss={product}&mcatid=&catid=&ss_source=&sb=1
+    rate_limit: 5
+    selectors:
+      listing_container: .cardbody, .search-card, .company-dtl
+      product: .producttitle, .elps.elps2, .product-name
+      company_name: .companyname, .company-name, .supplier-name
+      city: .newLocationUi, .location, .city
+      state: .newLocationUi
+      email: a[href^='mailto:']
+      phone: a[href^='tel:'], .mobile, .phone
+      website: a.company-url, a[href*='website'], .website a
+    pagination:
+      enabled: true
+      next_page_selector: .pagination .next, a[rel="next"]
+      page_param: page
+      max_pages: 2
+      results_per_page: 20
+  exportersindia:
+    enabled: true
+    base_url: https://www.exportersindia.com
+    search_endpoint: https://www.exportersindia.com/search.php?srch_catg_ty=prod&term={product}&cont=IN&ss_status=N
+    rate_limit: 2
+    selectors:
+      listing_container: .company-profile, .company-info, .supplier-info
+      company_name: .company-name, .business-name, .supplier-name, h3 a
+      product: .product-name, .service-name, .product-category
+      city: .location, .address, .city, .place
+      state: .state, .location-state
+      website: .website a, .company-url, a[title*='website']
+      email: .email, a[href^='mailto:'], .contact-email
+      phone: .phone, .mobile, .contact, a[href^='tel:']
+    pagination:
+      enabled: true
+      next_page_selector: .pagination .next, a[rel='next']
+      page_param: page
+      max_pages: 5
+      results_per_page: 20

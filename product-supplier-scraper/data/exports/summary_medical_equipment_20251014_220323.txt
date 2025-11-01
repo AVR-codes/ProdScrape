@@ -1,0 +1,24 @@
+SUPPLIER EXTRACTION SUMMARY REPORT
+==================================================
+
+Product Searched: medical equipment
+Date Generated: 2025-10-14 22:03:23
+
+SCRAPING STATISTICS:
+--------------------
+Sources Used: exportersindia
+Total HTML Collected: 408,107 characters
+Success Rate: 1/1
+
+SUPPLIER STATISTICS:
+--------------------
+Total Suppliers Found: 4
+
+By Source:
+  • exportersindia: 4 suppliers
+
+DATA QUALITY:
+--------------------
+Suppliers with Phone: 0 (0.0%)
+Suppliers with Email: 0 (0.0%)
+Suppliers with Website: 4 (100.0%)

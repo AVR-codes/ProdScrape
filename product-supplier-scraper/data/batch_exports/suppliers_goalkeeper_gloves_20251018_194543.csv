@@ -1,0 +1,5 @@
+rank,company_name,product,city,state,country,email,phone,website,address,quality_score,data_quality,rank_score,confidence_level,multi_source,verified_contacts,data_completeness,sources,description,contact_person,full_address,source,scraped_date
+1,Nuway Enterprises,Not specified,Not Specified,,,nuwayenterprisesind@gmail.com,+91-8130171600,https://www.nuwayenterprises.in,,80,High,105.0,Medium,False,True,60.0,exportersindia,,,,exportersindia,2025-10-18 19:45:43.746250
+2,Indian Sports Co,Not specified,Not Specified,,,indiansports20@yahoo.com,+91-9356362143,https://www.indiansportsco.com,,80,High,105.0,Medium,False,True,60.0,exportersindia,,,,exportersindia,2025-10-18 19:45:43.747424
+3,Iris International,Not specified,Not Specified,,,irisindiaglobal@gmail.com,,https://www.irisinternationalindia.in,,55,Medium,55.0,Low,False,False,50.0,exportersindia,,,,exportersindia,2025-10-18 19:45:43.747476
+4,Virat Sports,Not specified,Not Specified,Uttar Pradesh,,,,https://www.exportersindia.com/s-k-international-ludhiana-3631995,,25,Low,25.0,Low,False,False,50.0,exportersindia,,,"Suraj Kund, Meerut, Uttar Pradesh",exportersindia,2025-10-18 19:45:43.747439

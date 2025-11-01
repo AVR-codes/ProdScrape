@@ -1,0 +1,26 @@
+# General settings (delays, timeouts, etc.)
+
+# HTTP Request Settings
+request_timeout: 30 # seconds
+default_rate_limit: 2 # seconds between requests
+max_retries: 3
+
+# Browser Settings
+user_agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.0.0 Safari/537.36"
+
+# Logging Configuration
+enable_logging: true
+log_level: "INFO" # Options: DEBUG, INFO, WARNING, ERROR, CRITICAL
+
+# Output Settings
+output_format:
+  - "CSV"
+  - "Excel"
+
+# Scraping Limits
+max_results_per_source: 100
+
+# Additional Settings
+concurrent_requests: 1 # Number of concurrent requests (increase with caution)
+verify_ssl: true # Verify SSL certificates
+follow_redirects: true # Follow HTTP redirects

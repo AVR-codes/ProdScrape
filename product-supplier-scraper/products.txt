@@ -1,0 +1,9 @@
+# Sample Products List for Batch Scraping
+# Lines starting with # are comments and will be ignored
+# One product per line
+
+goalkeeper gloves
+cotton bags
+leather shoes
+sports equipment
+medical equipment

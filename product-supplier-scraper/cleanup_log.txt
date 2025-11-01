@@ -1,0 +1,52 @@
+2025-10-18 21:44:44,923 - INFO - [DRY RUN] Would remove: C:\Users\anees\Documents\Projects\Webscraper\product-supplier-scraper\__pycache__
+2025-10-18 21:44:44,927 - INFO - [DRY RUN] Would remove: C:\Users\anees\Documents\Projects\Webscraper\product-supplier-scraper\utils\__pycache__
+2025-10-18 21:44:44,930 - INFO - [DRY RUN] Would remove: C:\Users\anees\Documents\Projects\Webscraper\product-supplier-scraper\src\exporters\__pycache__
+2025-10-18 21:44:44,931 - INFO - [DRY RUN] Would remove: C:\Users\anees\Documents\Projects\Webscraper\product-supplier-scraper\src\models\__pycache__
+2025-10-18 21:44:44,932 - INFO - [DRY RUN] Would remove: C:\Users\anees\Documents\Projects\Webscraper\product-supplier-scraper\src\parsers\__pycache__
+2025-10-18 21:44:44,933 - INFO - [DRY RUN] Would remove: C:\Users\anees\Documents\Projects\Webscraper\product-supplier-scraper\src\scrapers\__pycache__
+2025-10-18 21:44:44,934 - INFO - [DRY RUN] Would remove: C:\Users\anees\Documents\Projects\Webscraper\product-supplier-scraper\src\utils\__pycache__
+2025-10-18 21:44:44,937 - INFO - [DRY RUN] Would remove: C:\Users\anees\Documents\Projects\Webscraper\product-supplier-scraper\__pycache__\config.cpython-313.pyc
+2025-10-18 21:44:44,938 - INFO - [DRY RUN] Would remove: C:\Users\anees\Documents\Projects\Webscraper\product-supplier-scraper\__pycache__\main.cpython-313.pyc
+2025-10-18 21:44:44,938 - INFO - [DRY RUN] Would remove: C:\Users\anees\Documents\Projects\Webscraper\product-supplier-scraper\__pycache__\production_csv_exporter.cpython-313.pyc
+2025-10-18 21:44:44,938 - INFO - [DRY RUN] Would remove: C:\Users\anees\Documents\Projects\Webscraper\product-supplier-scraper\utils\__pycache__\aggregator.cpython-313.pyc
+2025-10-18 21:44:44,939 - INFO - [DRY RUN] Would remove: C:\Users\anees\Documents\Projects\Webscraper\product-supplier-scraper\utils\__pycache__\config_loader.cpython-313.pyc
+2025-10-18 21:44:44,939 - INFO - [DRY RUN] Would remove: C:\Users\anees\Documents\Projects\Webscraper\product-supplier-scraper\utils\__pycache__\data_cleaner.cpython-313.pyc
+2025-10-18 21:44:44,943 - INFO - [DRY RUN] Would remove: C:\Users\anees\Documents\Projects\Webscraper\product-supplier-scraper\src\utils\__pycache__\config.cpython-313.pyc
+2025-10-18 21:44:44,944 - INFO - [DRY RUN] Would remove: C:\Users\anees\Documents\Projects\Webscraper\product-supplier-scraper\src\utils\__pycache__\http_client.cpython-313.pyc
+2025-10-18 21:44:44,944 - INFO - [DRY RUN] Would remove: C:\Users\anees\Documents\Projects\Webscraper\product-supplier-scraper\src\utils\__pycache__\logger.cpython-313.pyc
+2025-10-18 21:44:44,944 - INFO - [DRY RUN] Would remove: C:\Users\anees\Documents\Projects\Webscraper\product-supplier-scraper\src\utils\__pycache__\__init__.cpython-313.pyc
+2025-10-18 21:44:44,945 - INFO - [DRY RUN] Would remove: C:\Users\anees\Documents\Projects\Webscraper\product-supplier-scraper\src\scrapers\__pycache__\base_scraper.cpython-313.pyc
+2025-10-18 21:44:44,946 - INFO - [DRY RUN] Would remove: C:\Users\anees\Documents\Projects\Webscraper\product-supplier-scraper\src\scrapers\__pycache__\exportersindia_scraper.cpython-313.pyc
+2025-10-18 21:44:44,946 - INFO - [DRY RUN] Would remove: C:\Users\anees\Documents\Projects\Webscraper\product-supplier-scraper\src\scrapers\__pycache__\scraper_factory.cpython-313.pyc
+2025-10-18 21:44:44,946 - INFO - [DRY RUN] Would remove: C:\Users\anees\Documents\Projects\Webscraper\product-supplier-scraper\src\scrapers\__pycache__\selenium_indiamart_scraper.cpython-313.pyc
+2025-10-18 21:44:44,946 - INFO - [DRY RUN] Would remove: C:\Users\anees\Documents\Projects\Webscraper\product-supplier-scraper\src\scrapers\__pycache__\__init__.cpython-313.pyc
+2025-10-18 21:44:44,947 - INFO - [DRY RUN] Would remove: C:\Users\anees\Documents\Projects\Webscraper\product-supplier-scraper\src\parsers\__pycache__\data_cleaner.cpython-313.pyc
+2025-10-18 21:44:44,947 - INFO - [DRY RUN] Would remove: C:\Users\anees\Documents\Projects\Webscraper\product-supplier-scraper\src\parsers\__pycache__\html_parser.cpython-313.pyc
+2025-10-18 21:44:44,948 - INFO - [DRY RUN] Would remove: C:\Users\anees\Documents\Projects\Webscraper\product-supplier-scraper\src\parsers\__pycache__\__init__.cpython-313.pyc
+2025-10-18 21:44:44,948 - INFO - [DRY RUN] Would remove: C:\Users\anees\Documents\Projects\Webscraper\product-supplier-scraper\src\models\__pycache__\supplier.cpython-313.pyc
+2025-10-18 21:44:44,949 - INFO - [DRY RUN] Would remove: C:\Users\anees\Documents\Projects\Webscraper\product-supplier-scraper\src\models\__pycache__\__init__.cpython-313.pyc
+2025-10-18 21:44:44,949 - INFO - [DRY RUN] Would remove: C:\Users\anees\Documents\Projects\Webscraper\product-supplier-scraper\src\exporters\__pycache__\csv_exporter.cpython-313.pyc
+2025-10-18 21:44:44,949 - INFO - [DRY RUN] Would remove: C:\Users\anees\Documents\Projects\Webscraper\product-supplier-scraper\src\exporters\__pycache__\excel_exporter.cpython-313.pyc
+2025-10-18 21:44:44,949 - INFO - [DRY RUN] Would remove: C:\Users\anees\Documents\Projects\Webscraper\product-supplier-scraper\src\exporters\__pycache__\__init__.cpython-313.pyc
+2025-10-18 21:44:44,963 - INFO - [DRY RUN] Would remove: C:\Users\anees\Documents\Projects\Webscraper\product-supplier-scraper\data\exports\.gitkeep
+2025-10-18 21:44:44,974 - INFO - Created: docs/implementation/
+2025-10-18 21:44:44,975 - INFO - Created: docs/verification/
+2025-10-18 21:44:44,975 - INFO - Created: docs/api/
+2025-10-18 21:44:44,976 - INFO - [DRY RUN] Would create/update: C:\Users\anees\Documents\Projects\Webscraper\product-supplier-scraper\.gitignore
+2025-10-18 21:45:29,746 - INFO - Created: docs/implementation/
+2025-10-18 21:45:29,748 - INFO - Created: docs/verification/
+2025-10-18 21:45:29,749 - INFO - Created: docs/api/
+2025-10-18 21:45:29,752 - INFO - Updated: C:\Users\anees\Documents\Projects\Webscraper\product-supplier-scraper\.gitignore
+2025-10-18 21:47:19,623 - INFO - Created backup directory: C:\Users\anees\Documents\Projects\Webscraper\product-supplier-scraper\.backup\cleanup_20251018_214719
+2025-10-18 21:47:19,677 - INFO - Updated: C:\Users\anees\Documents\Projects\Webscraper\product-supplier-scraper\.gitignore
+2025-10-18 21:47:43,102 - INFO - Created backup directory: C:\Users\anees\Documents\Projects\Webscraper\product-supplier-scraper\.backup\cleanup_20251018_214743
+2025-10-18 21:47:43,373 - INFO - Removed: C:\Users\anees\Documents\Projects\Webscraper\product-supplier-scraper\__pycache__
+2025-10-18 21:47:43,378 - INFO - Removed: C:\Users\anees\Documents\Projects\Webscraper\product-supplier-scraper\utils\__pycache__
+2025-10-18 21:47:43,381 - INFO - Removed: C:\Users\anees\Documents\Projects\Webscraper\product-supplier-scraper\src\exporters\__pycache__
+2025-10-18 21:47:43,384 - INFO - Removed: C:\Users\anees\Documents\Projects\Webscraper\product-supplier-scraper\src\models\__pycache__
+2025-10-18 21:47:43,387 - INFO - Removed: C:\Users\anees\Documents\Projects\Webscraper\product-supplier-scraper\src\parsers\__pycache__
+2025-10-18 21:47:43,391 - INFO - Removed: C:\Users\anees\Documents\Projects\Webscraper\product-supplier-scraper\src\scrapers\__pycache__
+2025-10-18 21:47:43,395 - INFO - Removed: C:\Users\anees\Documents\Projects\Webscraper\product-supplier-scraper\src\utils\__pycache__
+2025-10-18 21:47:43,414 - INFO - Removed: C:\Users\anees\Documents\Projects\Webscraper\product-supplier-scraper\data\exports\.gitkeep
+2025-10-18 21:47:43,420 - INFO - Updated: C:\Users\anees\Documents\Projects\Webscraper\product-supplier-scraper\.gitignore
+2025-10-18 21:49:08,267 - INFO - [DRY RUN] Would create/update: C:\Users\anees\Documents\Projects\Webscraper\product-supplier-scraper\.gitignore

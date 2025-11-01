@@ -1,0 +1,33 @@
+{
+  "run_info": {
+    "timestamp": "2025-10-18T19:22:55.724563",
+    "product_query": "goalkeeper gloves",
+    "sources_requested": "all",
+    "output_file": "data\\exports\\suppliers_goalkeeper_gloves_20251018_192255.csv",
+    "log_file": "logs\\scraper_run_20251018_191717.log"
+  },
+  "arguments": {
+    "min_quality": 0,
+    "max_results": 10,
+    "no_dedupe": false,
+    "format": "detailed"
+  },
+  "summary": {
+    "total_raw_results": 43,
+    "total_after_cleaning": 43,
+    "total_after_dedup": 5,
+    "final_count": 5,
+    "multi_source_count": 0,
+    "avg_quality_score": 42.0,
+    "sources_used": [
+      "exportersindia",
+      "indiamart"
+    ],
+    "execution_time_seconds": 0.04
+  },
+  "filters_applied": {
+    "remove_duplicates": true,
+    "min_quality_score": 0,
+    "max_results": 10
+  }
+}

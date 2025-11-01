@@ -1,0 +1,36 @@
+SUPPLIER EXTRACTION SUMMARY REPORT
+==================================================
+
+Product Searched: medical equipment
+Date Generated: 2025-10-14 22:04:36
+
+SCRAPING STATISTICS:
+--------------------
+Sources Used: exportersindia, indiamart_selenium
+Total HTML Collected: 801,841 characters
+Success Rate: 2/2
+
+SUPPLIER STATISTICS:
+--------------------
+Total Suppliers Found: 13
+
+By Source:
+  • indiamart_selenium: 9 suppliers
+  • exportersindia: 4 suppliers
+
+Top Cities:
+  • New Delhi-Deals In Warangal1571-A: 1 suppliers
+  • Warangalh.No.8-12-152/1 Durgeshwara Swamy Temple Warangal Warangal Urban: 1 suppliers
+  • Khammamh No 11-3-189/1: 1 suppliers
+  • Hyderabad- Deals In Warangal75: 1 suppliers
+  • Hyderabadc/O Spacion Business Centre: 1 suppliers
+  • Hyderabad7-1-185: 1 suppliers
+  • Hyderabad# 8-4-199: 1 suppliers
+  • Vijayawadaground Floor: 1 suppliers
+  • Vijayawadafirst Floor 28-25-37 Arundelpet Nasurulla Khan Street Vijayawada Krishna: 1 suppliers
+
+DATA QUALITY:
+--------------------
+Suppliers with Phone: 0 (0.0%)
+Suppliers with Email: 0 (0.0%)
+Suppliers with Website: 13 (100.0%)

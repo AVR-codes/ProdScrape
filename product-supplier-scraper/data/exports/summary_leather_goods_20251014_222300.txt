@@ -1,0 +1,24 @@
+SUPPLIER EXTRACTION SUMMARY REPORT
+==================================================
+
+Product Searched: leather goods
+Date Generated: 2025-10-14 22:23:00
+
+SCRAPING STATISTICS:
+--------------------
+Sources Used: exportersindia
+Total HTML Collected: 347,697 characters
+Success Rate: 1/1
+
+SUPPLIER STATISTICS:
+--------------------
+Total Suppliers Found: 7
+
+By Source:
+  • exportersindia: 7 suppliers
+
+DATA QUALITY:
+--------------------
+Suppliers with Phone: 0 (0.0%)
+Suppliers with Email: 0 (0.0%)
+Suppliers with Website: 7 (100.0%)

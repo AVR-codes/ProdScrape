@@ -1,0 +1,212 @@
+scrapers:
+  indiamart:
+    enabled: true
+    base_url: https://www.indiamart.com
+    search_endpoint: https://www.indiamart.com/search.mp?ss={product}&mcatid=&catid=&ss_source=&sb=1
+    rate_limit: 3
+    selectors:
+      listing_container: .cardbody
+      product: .producttitle, .elps.elps2
+      company_name: .companyname
+      city: .newLocationUi
+      state: .newLocationUi
+      email: a[href^='mailto:']
+      phone: a[href^='tel:'], .mobile, .phone
+      website: a.company-url, a[href*='website']
+    pagination:
+      enabled: true
+      next_page_selector: .pagination .next, a[rel="next"]
+      page_param: page
+      max_pages: 3
+      results_per_page: 20
+  indiamart_selenium:
+    enabled: true
+    base_url: https://www.indiamart.com
+    search_endpoint: https://www.indiamart.com/search.mp?ss={product}&mcatid=&catid=&ss_source=&sb=1
+    rate_limit: 5
+    selectors:
+      listing_container: .cardbody, .search-card, .company-dtl
+      product: .producttitle, .elps.elps2, .product-name
+      company_name: .companyname, .company-name, .supplier-name
+      city: .newLocationUi, .location, .city
+      state: .newLocationUi
+      email: a[href^='mailto:']
+      phone: a[href^='tel:'], .mobile, .phone
+      website: a.company-url, a[href*='website'], .website a
+    pagination:
+      enabled: true
+      next_page_selector: .pagination .next, a[rel="next"]
+      page_param: page
+      max_pages: 2
+      results_per_page: 20
+  tradeindia:
+    enabled: true
+    base_url: https://www.tradeindia.com
+    search_endpoint: https://www.tradeindia.com/search.html?keyword={product}
+    rate_limit: 2
+    selectors:
+      listing_container: .product_list, .comp_wrap, .lst_view, .search-item, .company-list-item, .search-card
+      company_name: .comp_name, .company-name, h3.title, .company-title, .supplier-name, .companyname
+      product: .prod_name, .product-name, .prd_title, .product-title, .service-name, .product-desc
+      city: .loc, .location, .city, .address-city, .location-info .city
+      state: .state, .location-state, .address-state, .location-info .state
+      email: a[href^='mailto:'], .email, .contact-email, .email-id
+      phone: a[href^='tel:'], .mobile, .phone, .contact-phone, .phone-no, .mobile-no
+      website: .web_lnk, .website a, .company-url, .website-link
+    pagination:
+      enabled: true
+      next_page_selector: .pagination .next, a[rel='next']
+      page_param: page
+      max_pages: 5
+      results_per_page: 20
+  indiantradeportal:
+    enabled: true
+    base_url: https://www.indiantradeportal.in
+    search_endpoint: https://www.indiantradeportal.in/search.html?q={product}
+    rate_limit: 3
+    selectors:
+      company_name: .company-title, .business-name, h2.company
+      product: .product-desc, .service-name, .product-category
+      city: .city-name, .location-city, .address-city
+      state: .state-name, .location-state, .address-state
+      website: .website-link a, .company-url, a[title*='website']
+      email: .email-id, a[href^='mailto:'], .contact-mail
+      phone: .phone-no, .mobile-no, a[href^='tel:'], .contact-phone
+    pagination:
+      enabled: true
+      next_page_selector: .next-page, .pagination-next, a[rel='next']
+      page_param: p
+      max_pages: 5
+      results_per_page: 15
+  exporthub:
+    enabled: true
+    base_url: https://www.exporthub.com
+    search_endpoint: https://www.exporthub.com/search/{product}.html
+    rate_limit: 2
+    selectors:
+      listing_container: .product-item, .supplier-item, .listing-item, .company-item
+      company_name: .company-name, .supplier-name, .business-name, h3.title
+      product: .product-name, .product-title, .item-title, .product-desc
+      city: .location, .city, .address-city, .place
+      state: .state, .address-state, .location-state
+      email: a[href^='mailto:'], .email, .contact-email
+      phone: a[href^='tel:'], .phone, .mobile, .contact-phone
+      website: .website a, .company-url, a[title*='website']
+    pagination:
+      enabled: true
+      next_page_selector: .pagination .next, a[rel='next']
+      page_param: page
+      max_pages: 5
+      results_per_page: 20
+  exportersindia:
+    enabled: true
+    base_url: https://www.exportersindia.com
+    search_endpoint: https://www.exportersindia.com/search.php?srch_catg_ty=prod&term={product}&cont=IN&ss_status=N
+    rate_limit: 2
+    selectors:
+      listing_container: .company-profile, .company-info, .supplier-info
+      company_name: .company-name, .business-name, .supplier-name, h3 a
+      product: .product-name, .service-name, .product-category
+      city: .location, .address, .city, .place
+      state: .state, .location-state
+      website: .website a, .company-url, a[title*='website']
+      email: .email, a[href^='mailto:'], .contact-email
+      phone: .phone, .mobile, .contact, a[href^='tel:']
+    pagination:
+      enabled: true
+      next_page_selector: .pagination .next, a[rel='next']
+      page_param: page
+      max_pages: 5
+      results_per_page: 20
+  globalsources:
+    enabled: true
+    base_url: https://www.globalsources.com
+    search_endpoint: https://www.globalsources.com/gsol/GeneralSearch?keywords={product}
+    rate_limit: 2
+    selectors:
+      listing_container: .gs-item, .product-item, .supplier-item, .listing-item, .search-result, .result-item, .gs-result
+      company_name: .company-name, .supplier-name, .gs-company, h3 a, h2 a, .companyName, .company-title, .gs-supplier-name
+      product: .product-name, .product-title, .gs-product, .item-title, .product-desc, .gs-product-title, .productName
+      city: .location, .address, .city, .place, .gs-location, .supplier-location, .address-city
+      state: .state, .location-state, .address-state, .gs-state
+      website: .website a, .company-url, a[title*='website'], .gs-link, .supplier-website, .company-link a
+      email: .email, a[href^='mailto:'], .contact-email, .gs-email, .supplier-email
+      phone: .phone, .mobile, .contact, a[href^='tel:'], .gs-phone, .supplier-phone, .contact-phone
+    pagination:
+      enabled: true
+      next_page_selector: .pagination .next, a[rel='next'], .gs-next
+      page_param: page
+      max_pages: 5
+      results_per_page: 20
+  tradeindia_bypass:
+    enabled: true
+    name: TradeIndia_Bypass
+    base_url: https://www.tradeindia.com
+    search_path: /search
+    bypass_mode: cloudscraper
+    delay_range:
+      - 2
+      - 5
+    max_retries: 3
+    rate_limit: 3
+  indiamart_bypass:
+    enabled: true
+    name: IndiaMART_Bypass
+    base_url: https://www.indiamart.com
+    search_path: /search
+    bypass_mode: selenium
+    delay_range:
+      - 3
+      - 8
+    max_retries: 2
+    rate_limit: 6
+  globalsources_bypass:
+    enabled: true
+    name: GlobalSources_Bypass
+    base_url: https://www.globalsources.com
+    search_path: /gsol/GeneralSearch
+    bypass_mode: hybrid
+    delay_range:
+      - 4
+      - 9
+    max_retries: 3
+    rate_limit: 5
+  tradingpit:
+    enabled: true
+    base_url: https://tradingpit.com
+    search_endpoint: /search?q={product}
+    rate_limit: 2
+    selectors:
+      company_name: .company-name, .seller-name
+      product: .product-name, .prd-name
+      city: .city, .location
+      state: .state, .location
+      website: .website a, a.company-url
+      email: .email, a[href^='mailto:']
+      phone: .phone, a[href^='tel:']
+    pagination:
+      enabled: true
+      next_page_selector: .pagination .next
+      page_param: page
+      max_pages: 10
+      results_per_page: 20
+fallback_selectors:
+  company_name:
+    - h1, h2, h3
+    - .title, .name
+    - "[class*='company'], [class*='business']"
+  contact_info:
+    - a[href^='mailto:']
+    - a[href^='tel:']
+    - "[class*='contact'], [class*='phone'], [class*='email']"
+validation:
+  min_results_per_page: 5
+  required_fields:
+    - company_name
+    - product
+  optional_fields:
+    - city
+    - state
+    - website
+    - email
+    - phone
